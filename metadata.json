@@ -1,0 +1,8 @@
+{
+  "name": "NEXON – AI Image Generator",
+  "description": "A premium AI-powered image generation application with a modern mobile-first UI, featuring high-quality image generation, history, and prompt enhancement.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
